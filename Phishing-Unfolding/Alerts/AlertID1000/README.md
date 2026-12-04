@@ -145,9 +145,9 @@ The detection rules needs False Positivee Tuning.
 03/12/2026 03:21:02.574 - 03/12/2026 03:25:21.574 UTC
 
 **List of Related Entities:**
-- **Sender**: osman@fashionindustrytrends.xyz, keane@modernmillinerygroup.online, griffin@hatventuresworldwide.online, odom@gmail.com, stone@fashionindustrytrends.xyz, combs@hatventuresworldwide.online,  josephine@gmail.com
-- **Recipient**: contact@tryhatme.com, liam.espinoza@tryhatme.com, armaan.terry@tryhatme.com, michael.ascot@tryhatme.com, kyra.flores@tryhatme.com
-- **Subject**:
+- **Sender**: eileen@trendymillineryco.me
+- **Recipient**: support@tryhatme.com
+- **Subject**: Inheritance Alert: Unknown Billionaire Relative Left You Their Hat Fortunes
 - **Attachment**: None
 - **Direction**: Inbound
 
