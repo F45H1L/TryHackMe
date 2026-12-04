@@ -2,7 +2,6 @@
 
 ## 1. Alert Overview
 
-
 | Field | Details |
 |---|---|
 | Alert ID | 1015 |
